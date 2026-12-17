@@ -1,0 +1,44 @@
+=head2 Sat Mar 24 14:41:38 2012: C<Module> L<HTML::Tiny|HTML::Tiny>
+
+=over 4
+
+=item *
+
+C<installed into: /home/islandregister/perl>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 1.05>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Sat Mar 24 14:42:53 2012: C<Module> L<Captcha::reCAPTCHA|Captcha::reCAPTCHA>
+
+=over 4
+
+=item *
+
+C<installed into: /home/islandregister/perl>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 0.93>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+

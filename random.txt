@@ -1,0 +1,17 @@
+<CENTER><TABLE BORDER="0">
+<TR> <TD><P ALIGN="left"><FONT SIZE="-1">Eugene Field</FONT></P></TD> </TR>
+<TR> <TD><CENTER><B><BR>"Let my temptation be a book,<BR>
+Which I shall purchase, hold, and keep"</B></Center></TD></TR>
+<TR> <TD><P ALIGN="right"><FONT SIZE="-1"><BR>"The Bibliomaniac's Prayer"</FONT></P></TD> </TR>
+</TABLE></CENTER><P>
+%%
+<CENTER><TABLE BORDER="0">
+<TR> <TD><CENTER><B>"Books are keys to Wisdom's treasure;<BR>
+Books are gates to lands of pleasure;<BR>
+Books are paths that upward lead;<BR>
+Books are friends. Come, let us read."</B></Center></TD></TR>
+<TR> <TD><P ALIGN="right"><FONT SIZE="-2"><BR>Emily Poulsson [1853-], Inscription for the<BR>
+Children's Reading Room, Hopkinton, Mass.</FONT></P></TD> </TR>
+</TABLE></CENTER><P>
+%%
+<CENTER><B>"Knowledge is but a book away, <BR>Understanding, but a page..."</B></CENTER><BR>

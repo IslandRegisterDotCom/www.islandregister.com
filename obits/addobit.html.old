@@ -1,0 +1,51 @@
+<html>
+  <HEAD>
+<TITLE>The Island Register Obituaries Book!
+</TITLE>
+<META NAME="Generator" CONTENT="HTMLed Pro Version 2.0b">
+<META NAME="Keywords" CONTENT="Obituary Book, Genealogy, Prince Edward Island, Canada">
+<META HTTP-EQUIV="pragma" CONTENT="no-cache">
+<META name="robots" content="noindex">
+<meta name="robots" content="nofollow">
+<meta name="FreeFind" content="nofollow">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5232628419426823" crossorigin="anonymous"></script></head>
+<BODY BACKGROUND="obitbk3.jpg" TEXT="#000000" LINK="#FF0000" VLINK="#0000FF" ALINK="#008000">
+
+<HR><P>
+<CENTER><H2><FONT COLOR="Red"><EM>The Island Register - P.E.I. Obituary Page!</EM></FONT></H2></CENTER><P>
+<HR><P>
+
+<BLOCKQUOTE><Center><h3><EM><FONT COLOR="#0000FF">Please add your Obituaries!</FONT></EM></h3></center>
+<CENTER><IMG SRC="cem.gif" ALT="Island Register Obituaries" WIDTH="377" HEIGHT="155"></CENTER><BR>
+<CENTER><H4>Fill in the blanks below to add to our Obituary Book.  The only blanks that you must fill in are the comments, name, and Obit Surname section. <EM>Note:</EM> While typing your message, text will wrap automatically. Only press "Return" to space between paragraphs. Proofread your message before you press the submit button - this will be your last chance to correct errors. Click on the "<EM>Submit Query</EM>" button <EM>Once only</EM> to avoid duplicate entries, and <I>wait for the book to come back to with its acknowledgement.</I>. <P>
+
+<FONT COLOR="#FF8000"><B>Do not include notices for those who died off-island, those that died off-island belong in the</B></FONT> <A HREF="../stray/straybook.html">Strays Book</A> <FONT COLOR="#FF8000"><B>only. Queries about ancestors should be placed only in the Island Register <A HREF="../guestbook.html">Guestbook/Queries</A> Page Only!</B></FONT>! <P>
+
+Please include the Newspaper/Source the Information came from, and the date of publication in your text.</H4></CENTER></BLOCKQUOTE>
+<hr>
+    <BLOCKQUOTE><form method=POST action="http://12315.gate.protectwebform.com/">
+<!-- was https://www.islandregister.com/obits/obitbook.cgi -->
+<input type=hidden name=posturl value=3161> <BR>
+      Your Name:<input type=text name=realname size=30><br>
+      E-Mail (<U>If no Email leave blank!</U>):  <input type=text name=username size=40><br>
+      URL:(include http://)<input type=text name=url size=50><br>
+      City: <input type=text value="" name=city size=15> Province/State: <input type=text value="" name=state size=12>
+<!--  value="" added in line above -->
+      Country: <input type=text value=CAN name=country size=12><p>
+      <B>Surname of Obit. (in CAPITAL LETTERS)</B>: <input type=text name=sur size=28><p>
+      Please enter the obituary notice:<br>
+      <textarea name=comments COLS=80 ROWS=6 wrap="virtual"></textarea><p>
+
+<!-- <p><script language="JavaScript" src="http://www.junkeater.com/checkjs.php" charset="ISO-8859-1"></script></p> -->
+<BLOCKQUOTE><H5><FONT COLOR="#0000FF">Please proofread carefully. When done then click on Submit button <FONT COLOR="#FF0000"><U>once</U></FONT> only! As an anti-spam measure, this book requires a signature code to be signed: When correctly validated, our Server will acknowledge your entry within a minute. Please be patient, and let the server do its work.</FONT></H5></BLOCKQUOTE>
+      <input type=submit>  <input type=reset>
+    </form></BLOCKQUOTE><P>
+
+<HR><P>
+
+<CENTER><H5>Last Updated: 12/26/2006 8:13:38 AM </H5><P>
+<H5>[ <a href="obitbook.html">View Obits/Death Notices</a>] | [ <A HREF="../index.html">Return to "The Island Register" ]</A></H5></CENTER><P>
+<HR>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+The Island Register News --- Friday, Apr 19, 2002
+
+This Newsletter/Update notice will come to you each week, whenever there is news to report from the Island Register, or from the Genealogical, Heritage, and Historical community on Prince Edward Island. I would like to thank you for subscribing, and sincerely hope that you will find it a friendly, useful and fun adjunct to the Island Register.
+
+This week's newsletter this week is going out to 1084 subscribers who have signed up since the first issue in February, 2001. For any of you who missed previous issues of the newsletter, and who would like a zipped file containing all back issues, please email me. There are getting to be too many issues to send unzipped, but the zipped version may be read with any of the more common un-zipping programs such as WinZip, Pk-Unzip, etc. If you do not have an unzipping utility, I can send the file as a self-extracting executable (.exe) file. It will arrive virus scanned and ready to go.
+
+Should your email address should change for any reason, I would ask that you come to the Island Register's "What's New" Page (the same page you subscribed from), and using the delete function, type in your old email address as you originally subscribed it, then re-subscribe using your new address. This will help eliminate unnecessary email bounce on the server. I would very much appreciate your cooperation in this matter!
+
+________________________________________________________
+
+
+Spring 2002 Weather Notes:
+
+[~ = about]
+
+· Apr 12, 2002, - 9:00 a.m. temp, 3.6 deg. c., ~39 f. Today, sunny with morning cloudy periods. Maximum UV index 4 or moderate. Wind increasing to southwest 40 km/h with gusts to 60 this afternoon. High 10 c., 50 f. Tonight, clear this evening. Clouding over after midnight. Southwest wind 40 with gusts to 60. Low 4 c., 40 f.
+
+· Apr 13, 2002, - 9:00 a.m. temp, 6.9 deg. c., ~45 f. Today, mainly cloudy. A few showers developing later this morning giving up to 5 mm. Maximum UV index 4 or moderate. Southwest wind 40 km/h diminishing to light this afternoon. High 9 c. ~48 f. Tonight, cloudy. A few showers giving 2 to 5 mm. Low 6 c., ~43 f.
+
+· Apr 14, 2002, - 9:00 a.m. temp, 6.0 deg. c., ~43 f. Today, periods of rain. Rainfall amounts 15 to 20 mm. Wind light becoming northeast 30. Maximum UV index 2 or low. Temperature steady near 5 c., 41 f. Tonight, a few showers this evening then clear periods overnight. Further amounts slight. Northeast wind 30 diminishing to light. Low 2 c., ~36 f.
+
+· Apr 15, 2002, - 9:00 a.m. temp, 3.9 deg. c., ~39 f. Today, mainly cloudy with patchy early morning drizzle. Rain  developing this afternoon. Rainfall amounts near 5 mm. Maximum UV index 4 or moderate. Wind becoming southeast 20 km/h. High 6 c., ~43 f. Tonight, rain ending near midnight. Mainly cloudy thereafter with patchy drizzle. Rainfall amounts near 5 mm. Northeast wind 20 diminishing overnight to light. Low one c., ~34 f.
+
+· Apr 16, 2002, - 9:00 a.m. temp, 4 deg. c., ~39 f. Today, cloudy with sunny periods. Maximum UV index 4 or moderate. West wind 20 km/h. High 14 c., ~57 f. Tonight, cloudy. Showers developing late this evening ending before dawn. Rainfall amounts 5 to 10 mm. Southwest wind 20 shifting to north 30 to 40 after midnight. Low 2 c., ~36 f.
+
+· Apr 17, 2002, - 7:00 a.m. temp, 12 deg. c., ~54 f., 8:30 a.m. temp 6 deg. c., ~43 f. Very rapid cool down. Today, cloudy with sunny periods. Maximum UV index 4 or moderate. Northwest wind 20 km/h increasing to north 30 in the morning. Temperature falling to near zero by late in the day. Tonight, increasing cloudiness. Ice pellets developing overnight. North wind 20 diminishing to light. Low minus 3 c., ~27 f.
+_______________________________________________________
+
+The Genealogists Psalm
+
+Marie Vaniderstine passed along the following:
+
+Genealogy is my pastime, I shall not stray.
+It maketh me to lie down and examine half-buried tombstones.
+It leadeth me into still courthouses, It restoreth my ancestral
+knowledge.
+It leadeth me in paths of  census records & ship's passenger lists for my surname's sake.
+Yea, though I walk through the shadows of research libraries & microfilm readers,
+I shall fear no discouragement.
+For a strong urge is within me; the curiosity & motivation they comforteth me.
+It demandeth preparation of storage space for the acquisition of countless documents.
+It annointeth my head with burning midnight oil; my family group sheets runneth over.
+Surely birth, marriage, and death dates shall follow me all the daysof my life;
+And I shall dwell in the house of a Family-History seeker forever.
+_______________________________________________________
+
+Firewalls a Necessity:
+
+This is another of my articles intended to help our readers to stay aware of possible hazards on the Internet. I like to think that since I have been using the Internet for many years, that if I can be of help to others newer to computers or to the Internet by passing along these notes, that it is well worth while. With so many of the Island Register's users using high-speed connections now, and staying connected for hours at a time, it is time that I warn you all of the importance of using a firewall on your connection. If it saves one person from problems, the space taken by these notes is worth it.
+
+What is, and Why a Firewall?
+
+Hackers try on a regular basis to access your computer using remote programs via the Internet. These include remote access trojans, password crackers, key loggers, port scanners, applications that "phone home", and spyware that enters your computer using various software vulnerabilities and hidden ports via your Internet connection. Once there, they can mine your information, upload programs that will send out information such as passwords, financial information, and other sorts of private data. They can log every keypress you make. They can access anything you can access yourself. A firewall is a hardware device or software that prevents these intrusions, and gives the control back to you as to who or what is allowed to access your system; also what your system can send out on to the network. As previously mentioned, a firewall can be hardware, such as that built in to certain DSL Router boxes, but may also be software, such as McAfee's and Norton's firewall, and also the free ZoneAlarm software.
+
+Where can I get firewall software?
+
+You can purchase firewall software at your local computer store, Staples, Future Shop - or you can download a free firewall from Zone Labs, called ZoneAlarm. As my concern to see that all of you are as safe from intrusion and viruses, I will deal mainly with the free ZoneAlarm. Why? Because it is free, and it is more likely that if something is free, that one will take advantage of it. (BTW, I get nothing for referring you to ZoneAlarm :-) ZoneAlarm is a commercial product which has achieved an excellent reputation. They offer an enhanced version, ZoneAlarm Pro, which is $49.95 USD, also a free version which is FREE for personal and non-profit use. The free version has a few less features than the Pro version, yet offers the basic protection against intrusion that you require.
+
+You can download either version at:
+
+http://www.zonelabs.com/zap26_za_grid.html
+
+Installing the software is quite simple, just follow the prompts as you install. Once installed, you will begin to see the benefits of running it. When you first connect to the Internet, you will receive notices whenever a new (to it) piece of software attempts to use the Internet conection. This may include things such as your Internet dialer, email program, browser, ftp program, chat program, scheduled software updaters, etc. You should allow these to connect - you will be given the option. You will note that the program is aware of everything connecting to the Internet from your computer. It is also aware of everything which tries to connect to your computer from the outside - your greatest risk, and will alert you whenever such an intrusion is attempted. You may turn down these requests for connection, and prevent access to your computer. For those with a high-speed connection a firewall is a must.
+
+I Don't Have a High - Speed Connection, Do I Still Need a Firewall?
+
+Ok, here is where things start to get a bit tricky to explain. The reason that high speed users are at greatest risk, is they tend to maintain a connection for the longest time, remaining at a single I.P. address. This gives outside systems time to find you, and to intrude upon your system. This static I. P. address leaves you wide open to intrusion.
+
+Does this mean that if you are using a dial-up connection that you are 100% safe? Most dial-up connections use what is called a dynamic I. P. address. Each time you dial up, you are assigned an I. P. address selected out of a pool of addresses, making it unlikely you will have the same address twice, which in turn makes it harder for outside systems to find you.
+
+ So, are you safe? - in a word, No! Any time you are on for an extended period, you can still be at risk, or if you are assigned an I.P. address that another user has been using for some time before your call. My opinion is perhaps if you are not using high speed, that it wouldn't make sense to buy a dedicated hardware firewall, but you really should consider purchasing or downloading a software firewall, such as any of those named above. After all, your data is important to you, and no one else should be able to access it without your permission. The threat can be serious to your system, and to your privacy.
+
+What brought this to mind, is the other day, while my firewall was disabled, I was online for a considerable time working on the Register. When the work was done, I closed out my FTP agent, email program, and browser while still maintaining my connection. I happened to look in my taskbar at the connection monitor, and I saw that a data exchange was still taking place. It should not have been. I don't have any software on my machine set up to upload updates automatically - I have to initiate the update, so the possibility this having been a scheduled update loading was eliminated. Instantly the bells started ringing in my head - I realized an intrusion was taking place. I held my cursor over the monitor, and it gave me the information that an upload was taking place to my machine. This could have been a "snoop" program designed to mine information from my machine, then to send the information on to another system. It could have been anything. Needless to say, before the file could completely upload, I disconnected. Had I had my firewall running at this time, this could not have been an issue. Dumb. I immediately re-enabled my firewall. Since I re-enabled my firewall, there have been several attempts to intrude upon my system, all of which have been rejected by the software.
+
+I don't try to claim to be an expert at firewalls or Internet intrusion, and this is only intended to be a layman's explanation on the subject - it is much more complex subject than this. However, I hope that I get my point across - that it is a good idea to run a firewall. As with the virus warnings and updates I pass along each week, this is intended to save the readers of this newsletter from unknown hazards on the Internet. While the Internet is a wonderful place, one has to be aware, that by its nature, it can also present its hazards, and one should take the necessary steps to protect your system from not only viruses, but from intrusions.
+
+_______________________________________________________
+
+Viruses on Watch This Week
+
+Here's Dave's Hit List this week.
+
+· W32Gibe@mm (the hoax Windows Update virus)
+· W32.Nimda.enc
+
+_______________________________________________________
+
+
+New/Updated Lineages: This listing does not include those lineages which have simply been reformatted, only those that are new, or which have had significant additions.]
+
+· New, Apr 15, 2002 - Miriam Neill's "The Descendants of William Carr and Elizabeth Lawson" File!
+· New, Apr 15, 2002 - Miriam Neill's "The Descendants of William Ford and (1) unknown wife and (2) Eliza Ann Diamond" File!
+· New, Apr 15, 2002 - Miriam Neill's "The Descendants of Henry Neill and Anne M'Innis" File!
+· New, Apr 15, 2002 - Miriam Neill's "The Descendants of Peter Stewart and Ann Cameron" File!
+· New, Apr 15, 2002 - Miriam Neill's "The Descendants of Peter Stewart - and son, Peter" File!
+
+Please note: All the lineages on the Island Register's Lineage page are prepared by amateur genealogists and family historians - they are a wonderful aid for one's research, but must be used as a guide only - all information should be double checked for accuracy. I cannot stress this enough. Submitter's email addresses are given unless otherwise requested, so that you may contact the submitters for later information on the families, references and sources. If you see a connection to a lineage, or feel you might have one, please contact the submitter using the email link at the top of each lineage so that you can pool your resources!
+The Island Register's Lineage Page: https://www.islandregister.com/gindex.html
+
+________________________________________________________
+
+
+General Updates: (Includes Major updates and additions only)
+
+· Apr 16/17, 2002 - The Loyal Electors, Affidavit of Elisha LePage Esq. J.P. (1764-1813) - 30 May, 1811, Affidavit of William Roubel "The Loyal Electors" - 17 September, 1811, Letter from: Elisha LePage Jr. Sec. of the Society of Loyal Electors - 11 April, 1812 on our Land Database:
+https://www.islandregister.com/landrecords/landdata.html
+
+· Apr 15, 2002 - The Strange Case of Elisha Columbus LePage expanded with new information
+https://www.islandregister.com/landrecords/landdata.html
+
+· Apr 14, 2002 - Islanders in Boston, 1895 As printed in and written by VIATOR in the Sept. 30, Oct. 7, Oct. 15, and Oct. 23 issues of the Charlottetown Daily Examiner added to our "Fenceviewer's and other Lists" Page: https://www.islandregister.com/gazettes.html
+
+· Apr 13, 2002 - Several additions, and much more new documentation on out Polly Passenger List and Selkirk Settlers Page: https://www.islandregister.com/selkirk_settlers.html
+
+· Week till Apr 19 -  5 Family file(s) added 0 file(s) updated on our Lineages page bringing our total to 566. This is the date of the most recent change/addition only.
+
+-
+
+As always, you may view The Island Register's "What's New" page to see the latest additions in the interim between update letters: https://www.islandregister.com/whatsnew.html
+
+Please tell your friends about the newsletter/update service from the Island Register, and tell them how to subscribe.
+
+________________________________________________________
+
+
+Please help me out - if you have any notes of interest to the Register's users, P.E.I. Stories, Tales, Reminiscences, interesting tidbits, etc., that you would like to share, please pass them along to me so they may be added to future issues! Documents scanned, or in word processor format are preferred, and can be attached to an email, but if you have documents you would like to fax, I am now equipped with a plain paper fax machine - please contact me for my fax number.
+
+________________________________________________________
+
+
+I cannot always promise a full-fledged newsletter due to severe constraints on my time, but will always send you the latest updates and notes. Likewise, I cannot always promise a response to each letter, but each and every one will be read and appreciated.  I welcome feedback to this Newsletter, and to the Island Register.
+
+Email: dhunter@islandregister.com
+
+Please use the following address for all mail correspondence for the Island Register or for the newsletter:
+
+Dave Hunter,
+Rural Route 2,
+Vernon Bridge,
+Prince Edward Island,
+Canada, C0A 2E0.
+
+The Island Register - https://www.islandregister.com/

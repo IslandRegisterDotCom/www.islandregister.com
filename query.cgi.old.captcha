@@ -1,0 +1,541 @@
+#!/usr/bin/perl -I/home/islandregister/islandregister.com/perl -I/home/islandregister/islandregister.com/perl
+use Captcha::reCAPTCHA;
+use CGI;
+
+##############################################################################
+# Guestbook                     Version 2.3.1                                #
+# Copyright 1996 Matt Wright    mattw@worldwidemart.com                      #
+# Created 4/21/95               Last Modified 10/29/95                       #
+# Scripts Archive at:           http://www.worldwidemart.com/scripts/        #
+##############################################################################
+# COPYRIGHT NOTICE                                                           #
+# Copyright 1996 Matthew M. Wright  All Rights Reserved.                     #
+#                                                                            #
+# Guestbook may be used and modified free of charge by anyone so long as     #
+# this copyright notice and the comments above remain intact.  By using this #
+# code you agree to indemnify Matthew M. Wright from any liability that      #
+# might arise from it's use.                                                 #
+#                                                                            #
+# Selling the code for this program without prior written consent is         #
+# expressly forbidden.  In other words, please ask first before you try and  #
+# make money off of my program.                                              #
+#                                                                            #
+# Obtain permission before redistributing this software over the Internet or #
+# in any other medium.	In all cases copyright and header must remain intact.#
+##############################################################################
+# Set Variables
+
+$guestbookurl = "https://www.islandregister.com/query132.html";
+$guestbookreal = "/home/islandregister/islandregister.com/query132.html";
+$guestlog = "/home/islandregister/islandregister.com/querylog.html";
+$cgiurl = "https://www.islandregister.com/query.cgi";
+$date_command = "/bin/date";
+$recaptcha_public_key = "6Lc6XM8SAAAAAGWmzBi430DgYdsfNBW-oy8TzgSR";
+$recaptcha_private_key = "6Lc6XM8SAAAAANgg_uUGjGxVsULmUJqWg0Uankd3";
+
+# Set Your Options:
+$mail = 1;              # 1 = Yes; 0 = No // Set back to 1 when done
+$uselog = 1;            # 1 = Yes; 0 = No
+$linkmail = 1;          # 1 = Yes; 0 = No
+$separator = 1;         # 1 = <hr>; 0 = <p>
+$redirection = 0;       # 1 = Yes; 0 = No
+$entry_order = 1;       # 1 = Newest entries added first;
+                        # 0 = Newest Entries added last.
+$remote_mail = 1;       # 1 = Yes; 0 = No
+$allow_html = 0;        # 1 = Yes; 0 = No
+$line_breaks = 1;	# 1 = Yes; 0 = No
+
+# If you answered 1 to $mail or $remote_mail you will need to fill out
+# these variables below:
+$mailprog = '/usr/lib/sendmail';
+$recipient = 'dhunter@islandregister.com';
+
+# Done
+##############################################################################
+
+# Get the Date for Entry
+$date = `$date_command +"%A, %B %d, %Y at %T (%Z)"`; chop($date);
+$shortdate = `$date_command +"%D %T %Z"`; chop($shortdate);
+
+#Initialize form variables
+my $query = new CGI;
+
+#reCAPTCHA Variables
+my $challenge = $query->param('recaptcha_challenge_field');
+my $response = $query->param('recaptcha_response_field');
+
+#Form Variables
+my $ready = $query->param('ready'); #Name
+my $gentile = $query->param('gentile'); #Email
+my $aim = $query->param('aim'); #URL
+my $moniker = $query->param('moniker'); #Surname
+my $urmessg = $query->param('urmessg'); #Comments
+my $city = $query->param('city');
+my $state = $query->param('state');
+my $country = $query->param('country');
+
+
+# Strip HTML if not allowed
+if ($allow_html != 1)  {
+  $ready =~ s/<([^>]|\n)*>//g;
+  $gentile =~ s/<([^>]|\n)*>//g;
+  $aim =~ s/<([^>]|\n)*>//g;
+  $moniker =~ s/<([^>]|\n)*>//g;
+  $urmessg =~ s/<([^>]|\n)*>//g;
+  $city =~ s/<([^>]|\n)*>//g;
+  $state =~ s/<([^>]|\n)*>//g;
+  $country =~ s/<([^>]|\n)*>//g;
+} 
+
+# CAPTCHA
+my $c = Captcha::reCAPTCHA->new;
+
+# Verify submission
+my $result = $c->check_answer(
+    "$recaptcha_private_key", $ENV{'REMOTE_ADDR'},
+    $challenge, $response
+);
+
+if ( $result->{is_valid} ) {
+  # Wonderful
+}
+else {
+  # Error
+  &bad_captcha;
+}
+
+# Print the Blank Response Subroutines
+if ($urmessg eq "") {
+  &no_comments;
+}
+
+if ($ready eq "") {
+  &no_name;
+}
+
+# Begin the Editing of the Query Book File
+open (FILE,"$guestbookreal") || die "Can't Open $guestbookreal: $!\n";
+@LINES=<FILE>;
+close(FILE);
+$SIZE=@LINES;
+
+# Open Link File to Output
+open (GUEST,">$guestbookreal") || die "Can't Open
+$guestbookreal: $!\n";
+
+for ($i=0;$i<=$SIZE;$i++) {
+   $_=$LINES[$i];
+   if (/<!--begin-->/) {
+
+      if ($entry_order eq '1') {
+         print GUEST "<!--begin-->\n";
+      }
+
+      if ($line_breaks == 1) {
+         $urmessg =~ s/\cM\n/<br>\n/g;
+      }
+
+      print GUEST "<center>$date<br>\n\n";
+
+
+
+      print GUEST "$ready";
+      #Email
+      $gentile = $gentile;
+      #$gentile =~ s/$find/$replace/g;
+      $gentile =~ s/\@/\ [at\] /g;
+      $gentile =~ s/\./\ [dot\] /g;
+      if ( $gentile ){
+         if ($linkmail eq '1') {
+            print GUEST " \&lt;<a href=\"mailto:$gentile\">"; 
+            print GUEST "$gentile</a>\&gt;";
+         }
+         else {
+            print GUEST " &lt;$gentile&gt;";
+         }
+      }
+
+
+
+      if ( $aim ) {
+          print GUEST "<br>\n";
+          print GUEST "Web Site - <a
+          href=\"$aim\" TARGET=\"_blank\">$aim</a>";
+
+      }
+
+      print GUEST "<br>\n";
+
+      if ( $city ){
+         print GUEST "$city,";
+      }
+
+      if ( $state ){
+         print GUEST " $state";
+      }
+
+      if ( $country ){
+         print GUEST " $country</center>";
+
+      }
+
+      if ( $moniker ) {
+          print GUEST "<br>\n";
+          print GUEST "<B>$moniker</B>";
+      }
+
+      if ( $urmessg ){
+          print GUEST "<br>\n";
+          print GUEST "$urmessg<br>\n";
+      }
+
+
+
+      if ($separator eq '1') {
+         print GUEST "<hr>\n\n";
+      }
+      else {
+         print GUEST "<p>\n\n";
+      }
+
+      if ($entry_order eq '0') {
+         print GUEST "<!--begin-->\n";
+      }
+
+   }
+   else {
+      print GUEST $_;
+   }
+}
+
+close (GUEST);
+
+# Log The Entry
+
+if ($uselog eq '1') {
+   &log('entry');
+}
+
+
+#########
+# Options
+
+# Mail Option
+if ($mail eq '1') {
+   open (MAIL, "|$mailprog $recipient") || die "Can't open
+   $mailprog!\n";
+
+   print MAIL "Reply-to: $gentile
+   ($ready)\n"; print MAIL "From: $gentile
+   ($ready)\n"; print MAIL "Subject: Entry to Query Book\n\n";
+   print MAIL "You have a new entry in your Island Register Query Book:\n\n";
+   print MAIL
+   "------------------------------------------------------\n";
+
+#Added July 26
+   print MAIL "Hostname: $ENV{'REMOTE_HOST'}\nIP: $ENV{'REMOTE_ADDR'}\n";
+   print MAIL "Browser: $ENV{'HTTP_USER_AGENT'}\n\n";
+#End Added
+
+   print MAIL "$ready";
+
+   if ( $gentile ){
+      print MAIL " <$gentile>";
+   }
+
+   if ( $aim ){
+      print MAIL "\n";
+      print MAIL "Web Site - <$aim>";
+   }
+
+   print MAIL "\n";
+
+
+   if ( $city ){
+      print MAIL "$city,";
+   }
+
+   if ( $state ){
+      print MAIL " $state";
+   }
+
+   if ( $country ){
+      print MAIL " $country";
+   }
+
+   print MAIL "\n";
+
+if ( $urmessg ){
+   print MAIL "\n";
+   print MAIL "$urmessg\n";
+   }
+
+   print MAIL "\n";
+   print MAIL "$date\n";
+   print MAIL
+   "------------------------------------------------------\n";
+
+   close (MAIL);
+}
+
+if ($remote_mail eq '1' && $gentile) {
+   open (MAIL, "|$mailprog -t") || die "Can't open
+   $mailprog!\n";
+
+   print MAIL "To: $gentile\n";
+   print MAIL "From: $recipient\n";
+   print MAIL "Subject: Entry to Query book\n\n";
+   print MAIL "Thank you for adding to the Island Register Queries page.\n\n";
+   print MAIL "We hope you will find the information you want!\n\n";
+   print MAIL
+   "------------------------------------------------------\n";
+   print MAIL "$urmessg\n"; print MAIL
+   "$ready";
+
+   if ( $gentile ){
+      print MAIL " <$gentile>";
+   }
+
+   print MAIL "\n";
+
+   if ( $city ){
+      print MAIL "$city,";
+   }
+
+   if ( $state ){
+      print MAIL " $state";
+   }
+
+   if ( $country ){
+     print MAIL " $country";
+   }
+
+   print MAIL " - $date\n";
+   print MAIL
+   "------------------------------------------------------\n";
+
+   close (MAIL);
+}
+
+# Print Out Initial Output Location Heading
+if ($redirection eq '1') {
+   print "Location: $guestbookurl\n\n";
+}
+else {
+   &no_redirection;
+}
+
+#######################
+# Subroutines
+
+sub bad_captcha {
+   print "Content-type: text/html\n\n";
+   print "<html><head><title>Bad CAPTCHA</title><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5232628419426823" crossorigin="anonymous"></script></head>\n";
+   print "<body><h1>Your CAPTCHA was not correct.</h1>\n";
+   print "The CAPTCHA section in the Query book fillout form appears\n";
+   print "to be blank and therefore the Query book Addition was not\n";
+   print "added.  Please enter your CAPTCHA below.<p>\n";
+   print "<form method=POST action=\"$cgiurl\">\n";
+   print "Your Name:<input type=text name=\"ready\" size=30 ";
+   print "value=\"$ready\"><br>\n";
+   print "E-Mail: <input type=text name=\"gentile\"";
+   print "value=\"$gentile\" size=40><br>\n";
+   print "City: <input type=text name=\"city\" value=\"$city\" ";
+   print "size=15>, State: <input type=text name=\"state\" ";
+   print "value=\"$state\" size=15> Country: <input type=text ";
+   print "name=\"country\" value=\"$country\" size=15><br>\n";
+   print "Surname: <input type=text name=\"moniker\"";
+   print " value=\"$moniker\" size=40><br>\n";
+   print "Comments:<br>\n";
+   print "<textarea name=\"urmessg\" COLS=60 ROWS=4>$urmessg</textarea><p>\n";
+   print "
+  <script type=\"text/javascript\"
+     src=\"http://www.google.com/recaptcha/api/challenge?k=$recaptcha_public_key\">
+  </script>
+  <noscript>
+     <iframe src=\"http://www.google.com/recaptcha/api/noscript?k=$recaptcha_public_key\"
+         height=\"300\" width=\"500\" frameborder=\"0\"></iframe><br>
+     <textarea name=\"recaptcha_challenge_field\" rows=\"3\" cols=\"40\">
+     </textarea>
+     <input type=\"hidden\" name=\"recaptcha_response_field\"
+         value=\"manual_challenge\">
+  </noscript>
+  ";
+
+   print "<input type=submit> * <input type=reset></form><hr>\n";
+   print "Return to the <a href=\"$guestbookurl\">Query Book</a>.";
+   print "\n</body></html>\n";
+
+   # Log The Error
+   if ($uselog eq '1') {
+      &log('bad_captcha');
+   }
+
+   exit;
+}
+
+sub no_comments {
+   print "Content-type: text/html\n\n";
+   print "<html><head><title>No Comments</title><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5232628419426823" crossorigin="anonymous"></script></head>\n";
+   print "<body><h1>Your Comments appear to be blank</h1>\n";
+   print "The comment section in the Query book fillout form appears\n";
+   print "to be blank and therefore the Query book Addition was not\n";
+   print "added.  Please enter your comments below.<p>\n";
+   print "<form method=POST action=\"$cgiurl\">\n";
+   print "Your Name:<input type=text name=\"ready\" size=30 ";
+   print "value=\"$ready\"><br>\n";
+   print "E-Mail: <input type=text name=\"gentile\"";
+   print "value=\"$gentile\" size=40><br>\n";
+   print "City: <input type=text name=\"city\" value=\"$city\" ";
+   print "size=15>, State: <input type=text name=\"state\" ";
+   print "value=\"$state\" size=15> Country: <input type=text ";
+   print "name=\"country\" value=\"$country\" size=15><br>\n";
+   print "Surname: <input type=text name=\"moniker\"";
+   print " value=\"$moniker\" size=40><br>\n";
+   print "Comments:<br>\n";
+   print "<textarea name=\"urmessg\" COLS=60 ROWS=4>$urmessg</textarea><p>\n";
+   print "
+  <script type=\"text/javascript\"
+     src=\"http://www.google.com/recaptcha/api/challenge?k=$recaptcha_public_key\">
+  </script>
+  <noscript>
+     <iframe src=\"http://www.google.com/recaptcha/api/noscript?k=$recaptcha_public_key\"
+         height=\"300\" width=\"500\" frameborder=\"0\"></iframe><br>
+     <textarea name=\"recaptcha_challenge_field\" rows=\"3\" cols=\"40\">
+     </textarea>
+     <input type=\"hidden\" name=\"recaptcha_response_field\"
+         value=\"manual_challenge\">
+  </noscript>
+  ";
+   print "<input type=submit> * <input type=reset></form><hr>\n";
+   print "Return to the <a href=\"$guestbookurl\">Query Book</a>.";
+   print "\n</body></html>\n";
+
+   # Log The Error
+   if ($uselog eq '1') {
+      &log('no_comments');
+   }
+
+   exit;
+}
+
+sub no_name {
+   print "Content-type: text/html\n\n";
+   print "<html><head><title>No Name</title><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5232628419426823" crossorigin="anonymous"></script></head>\n";
+   print "<body><h1>Your Name appears to be blank</h1>\n";
+   print "The Name Section in the query book fillout form appears to\n";
+   print "be blank and therefore your entry to the query book was not\n";
+   print "added.  Please add your name in the blank below.<p>\n";
+   print "<form method=POST action=\"$cgiurl\">\n";
+   print "Your Name:<input type=text name=\"ready\" size=30><br>\n";
+   print "E-Mail: <input type=text name=\"gentile\"";
+   print " value=\"$gentile\" size=40><br>\n";
+   print "City: <input type=text name=\"city\" value=\"$city\" ";
+   print "size=15>, State: <input type=text name=\"state\" ";
+   print "value=\"$state\" size=2> Country: <input type=text ";
+   print "value=USA name=\"country\" value=\"$country\" ";
+   print "size=15><br>\n";
+   print "Surname: <input type=text name=\"moniker\"";
+   print " value=\"$moniker\" size=40><br>\n";
+   print "Comments:<br>\n";
+   print "<textarea name=\"urmessg\" COLS=60 ROWS=4>$urmessg</textarea><p>\n";
+   print "
+  <script type=\"text/javascript\"
+     src=\"http://www.google.com/recaptcha/api/challenge?k=$recaptcha_public_key\">
+  </script>
+  <noscript>
+     <iframe src=\"http://www.google.com/recaptcha/api/noscript?k=$recaptcha_public_key\"
+         height=\"300\" width=\"500\" frameborder=\"0\"></iframe><br>
+     <textarea name=\"recaptcha_challenge_field\" rows=\"3\" cols=\"40\">
+     </textarea>
+     <input type=\"hidden\" name=\"recaptcha_response_field\"
+         value=\"manual_challenge\">
+  </noscript>
+  ";
+   print "<input type=submit> * <input type=reset><hr>\n";
+   print "Return to the <a href=\"$guestbookurl\">Query Book</a>.";
+   print "\n</body></html>\n";
+
+   # Log The Error
+   if ($uselog eq '1') {
+      &log('no_name');
+   }
+
+   exit;
+}
+
+# Log the Entry or Error
+sub log {
+   $log_type = $_[0];
+   open (LOG, ">>$guestlog");
+   if ($log_type eq 'entry') {
+      print LOG "$ENV{'REMOTE_HOST'} - [$shortdate]<br>\n";
+   }
+   elsif ($log_type eq 'no_name') {
+      print LOG "$ENV{'REMOTE_HOST'} - [$shortdate] - ERR: No Name<br>\n";
+   }
+   elsif ($log_type eq 'bad_captcha') {
+      print LOG "$ENV{'REMOTE_HOST'} - [$shortdate] - ERR: Bad CAPTCHA<br>\n";
+   }
+   elsif ($log_type eq 'no_comments') {
+      print LOG "$ENV{'REMOTE_HOST'} - [$shortdate] - ERR: No ";
+      print LOG "Comments<br>\n";
+   }
+}
+
+# Redirection Option
+sub no_redirection {
+
+   # Print Beginning of HTML
+   print "Content-Type: text/html\n\n";
+   print "<html><head><title>Thank You</title><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5232628419426823" crossorigin="anonymous"></script></head>\n";
+   print "<body><h1>Thank You For Signing The Query Book</h1>\n";
+
+   # Print Response
+   print "Thank you for filling in the query book.  Your entry has\n";
+   print "been added to the query book.<hr>\n";
+   print "Here is what you submitted:<p>\n";
+   print "<b>$urmessg</b><br>\n";
+
+   if ($aim) {
+      print "<a href=\"$aim\">$ready</a>";
+   }
+   else {
+      print "$ready";
+   }
+
+   if ( $gentile ){
+      if ($linkmail eq '1') {
+         print " &lt;<a href=\"mailto:$gentile\">";
+         print "$gentile</a>&gt;";
+      }
+      else {
+         print " &lt;$gentile&gt;";
+      }
+   }
+
+   print "<br>\n";
+
+   if ( $city ){
+      print "$city,";
+   }
+
+   if ( $state ){
+      print " $state";
+   }
+
+   if ( $country ){
+      print " $country";
+   }
+
+   print " - $date<p>\n";
+
+   # Print End of HTML
+   print "<hr>\n";
+   print "<a href=\"$guestbookurl\">Back to the Query Book</a>\n";         print "- You may need to reload it when you get there to see your\n";
+   print "entry.\n";
+   print "</body></html>\n";
+
+   exit;
+}
+

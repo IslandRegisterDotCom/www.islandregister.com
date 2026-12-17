@@ -1,0 +1,91 @@
+For those receiving the Island Register Newsletter on AOL:
+
+As many of you know, AOL's new filters are causing problems with newsletter
+receipt. I have had positive reports that doing the following is working for
+several AOL subscribers to eliminate this problem:
+
+First of all, put the address dhunter@islandregister.com in your AOL address book - then....
+
+I think we learned something yesterday morning that will help.... It is in
+the way AOL 9.0 (For sure, and possibly some earlier versions - or if you
+have changed from AOL9 back to 8) works...  And unless you catch one of the
+more knowledgeable people at AOL or luck into the proper advice at AOL on-line
+support, you won't be told this...
+
+I am going to copy this from another message:
+
+With the enhanced security written into AOL 9, comes a problem for anything
+which winds up in the spam folder even once and which isn't noticed and marked
+as not being spam...
+
+If the enhanced security is turned on, as is the default, all things it thinks
+are spam automatically go to the spam folder. If one doesn't check this folder
+right away and misses the errant message, the IP of the messages there gets sent
+to the AOL server, and from that time onwards it blocks messages from that IP,
+EVEN IF ONE SHUTS OFF THE SPAM FILTERING.
+
+Meaning if once a person doesn't notice the newsletter there, it gets written
+to the AOL subscribers setting preferences not on your machine, but to the server,
+and you will not get further messages from that IP.
+
+Even if you turn off Spam protection, you won't get messages from those saved
+addresses until you clear the filter.
+
+So, it looks as though the instructions below, would allow one to again get the
+letters whether or not they chose to turn off the spam filter...
+
+From AOL Online Support:
+
+When told that the spam filter had been turned off by the above subscriber:
+
+9:04:10 AMAOLTechFTL However, you need to clear spam filters to ensure that you
+receive all e-mails.
+
+9:04:16 AMAOLTechFTL Have you tried clearing the Spam filters.
+
+9:04:44 AM  Okay, how do I do that
+
+9:04:56 AMAOLTechFTL Please follow this steps.
+
+9:05:24 AMAOLTechFTL Please go to AOL® Keyword: Spam Controls. Click the AOL'S
+ADVANCED SPAM FILTERS link. Click CLEAR FILTER.
+
+9:07:48 AM You're Done
+
+Once you have done this, the newsletter should arrive the next time it is sent out.
+However, there is no guarantee that if spam protection wasn't turned completely off,
+that it won't wind up in your spam folder, so you should check there. If it does show,
+up there then click on the "This is not spam" feature, and from then on, it will go to
+your regular folder...
+
+Update: Be aware that some AOL subscribers have been getting their newsletters on the Monday
+or Tuesday following the Friday mailing. Do not give up till then. It is being held up
+somehwere in the AOL system for whatever reason. So, please continue checking your spam
+folder for the next few days after newsletter day in case it goes there, follow the
+instructions in the above paragraph.
+
+This is odd, but it seems that once in a while, they are flushing their system of subscribed 
+newsletters - along with the Registers, I have had several reports that at the same time,
+people are also receiving missed Rootsweb Newsletters and list messages.
+
+So, this gives you another chance to get the newsletter - you will have to be extra
+vigilant the first newsletter day to check your spam folder in case it winds up there.
+If it does, don't forget to click on the "This is not spam" link (or whatever the
+exact wording is). This will ensure that from then on, the newsletter will go
+directly to your normal incoming box...
+
+This is new information one of our users got yesterday from AOL online support once
+she pursued it beyond accepting their first statement trying to promote their "Whitelisting"
+service which requires new newsletter software, and requires everyone who receives the
+newsletter to sign up again whether or not on AOL.
+
+So, If you hear of anyone who is using 9.0 or perhaps even other versions, pass this
+information along. It does sound as though it would work now I understand that the
+information that the stuff in the spam folder gets written to the server and has to
+be cleared before you will get the messages again...
+
+Incidentally, this should also help you to recover other newsletters and mailing list messages
+you might have been missing as well!
+
+Dave
+
